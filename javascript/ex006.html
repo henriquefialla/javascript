@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eventos DOM</title>
+    <style>
+        div#area {
+            border: 2px solid black;
+            height: 200px;
+            width: 200px;
+            line-height: 200px;
+            text-align: center;
+            background-color: rgb(142, 251, 255);
+        }
+    </style>
+</head>
+<body>
+    <div id="area">
+        interaja
+    </div>
+    <script>
+        let area=document.getElementById('area')
+        area.addEventListener('click', clicar)
+        area.addEventListener('mouseenter', entrar)
+        area.addEventListener('mouseout', sair)
+
+        function clicar() {
+            area.innerText='clicou'
+            area.style.background='red'
+        }
+
+        function entrar() {
+            area.innerText='entrou'
+            area.style.background='lightgreen'
+        }
+
+        function sair() {
+            area.innerText='saiu'
+        }
+    </script>
+</body>
+</html>

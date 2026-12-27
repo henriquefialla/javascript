@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aprendendo o DOM</title>
+    <style>
+        body {
+            background-color: chartreuse;
+            color: white;
+            font:15pt arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>iniciando estudos com <strong>DOM</strong></h1>
+    <p>aqui vai o resultado</p>
+    <div>clique em mim</div>
+
+    <script>
+        let p1 = document.getElementsByTagName('p') [0]
+        document.write('esta escrito assim: ' + p1.innerText)
+    </script>
+</body>
+</html>
